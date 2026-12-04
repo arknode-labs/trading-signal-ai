@@ -1,0 +1,23 @@
+# Locked for Python 3.12. Use xgboost-cpu to avoid GPU runtime dependencies.
+annotated-types==0.7.0
+iniconfig==2.1.0
+joblib==1.5.1
+numpy==2.2.6
+packaging==25.0
+pandas==2.2.3
+pluggy==1.6.0
+pyarrow==20.0.0
+pydantic==2.11.5
+pydantic-core==2.33.2
+pytest==8.3.5
+python-dateutil==2.9.0.post0
+pytz==2025.2
+PyYAML==6.0.2
+scikit-learn==1.6.1
+scipy==1.15.3
+six==1.17.0
+threadpoolctl==3.6.0
+typing-extensions==4.13.2
+typing-inspection==0.4.1
+tzdata==2025.2
+xgboost-cpu==2.1.4

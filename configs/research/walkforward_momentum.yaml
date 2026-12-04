@@ -1,0 +1,33 @@
+experiment_name: synthetic_momentum
+seed: 42
+engine: canonical
+data:
+  strategy_name: lagged_momentum
+  strategy_params:
+    lookback_bars: 8
+  source_dir: results/bars
+  timeframe: 1h
+  tickers: [DEMO-USD, SAMPLE-USD]
+  sim_strategy: D_fixed_exit
+  horizon: 6
+  fees_pct: 0.10
+  slippage_model: fixed_bps
+  fixed_slippage_bps: 1.0
+retraining:
+  mode: unified
+  threshold: 0.5
+  nthread: 1
+folds:
+  mode: monthly
+  months: ["2024-03", "2024-04"]
+  min_train_trades: 100
+  min_test_trades: 30
+  purge_bars: 6
+portfolio:
+  enabled: true
+  max_positions: 4
+  leverage: 1.0
+  priority_col: meta_prob
+reporting:
+  output_dir: results/walkforward
+  formats: [csv, markdown]
